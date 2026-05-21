@@ -1,2 +1,2 @@
 # pagina-de-Login-para-usuarios
-Página de Login para usuários, criado com html e css, efeito Neon brilhante, dando voltas ao campo do digito das credenciais.
+Página de login para usuários, criada com HTML e CSS, com efeito néon brilhante animado ao redor dos campos de credenciais.
